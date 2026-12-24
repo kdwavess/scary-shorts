@@ -29,8 +29,6 @@ synthesised sound. Styles: psychological twists, creepy everyday life, ghosts an
 ## Log
 Add one line per video to `log.md`: number, date, title, the twist in a few words.
 
-## Who uploads what
-Windsor.ai's trial plan allows one YouTube upload a day (resets at midnight Pacific), so since 24 December 2026:
-- The 10:00 video is uploaded automatically, private until its time.
-- The 17:00 and 20:00 videos are sent to the user, who uploads them. Log them as `user uploads`; never upload them.
-- Seasonal stories only make sense on their day.
+## Schedule
+One video a day at 10:00 UK time, uploaded the morning before and private until then. Windsor.ai's trial plan
+allows one YouTube upload a day (resets at midnight Pacific). Seasonal stories should land on their day.
