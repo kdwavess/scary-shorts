@@ -28,3 +28,11 @@ synthesised sound. Styles: psychological twists, creepy everyday life, ghosts an
 
 ## Log
 Add one line per video to `log.md`: number, date, title, the twist in a few words.
+
+## When uploads are limited
+Windsor.ai's trial plan allows one YouTube upload a day (resets at midnight Pacific). A row marked `no` is waiting.
+- Use waiting videos before making new ones, and make only enough new ones to have three for the day.
+- A waiting video's file is on the `videos` branch as NNN.mp4 (`git fetch origin videos`), or can be rebuilt from its
+  story folder with `voice` then `render`. Running host.sh replaces the whole branch, so include every waiting video.
+- When a waiting video moves to a new slot, change its date in log.md.
+- Seasonal stories only make sense on their day. If one misses it, mark it `held` and leave it for next year.
