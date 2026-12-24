@@ -1,0 +1,8 @@
+build/
+*.mp4
+*.wav
+*.onnx
+*.bin
+__pycache__/
+*.jpg
+*.png

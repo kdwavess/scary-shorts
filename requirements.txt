@@ -1,0 +1,7 @@
+kokoro-onnx
+soundfile
+cairocffi
+opencv-python-headless
+numpy
+scipy
+pillow
