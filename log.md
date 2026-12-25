@@ -6,5 +6,5 @@ Files for waiting videos are on the `videos` branch as NNN.mp4.
 |---|---|---|---|---|
 | 001 | 2026-12-24 10:00 | My doorbell camera knows my face | Doorbell camera; narrator seen walking in 41 times, never out | https://www.youtube.com/watch?v=YJYkU08y45M |
 | 004 | 2026-12-25 10:00 | My dad still dresses up as Santa | Christmas; dad stopped years ago, the suit is in the loft, someone else is behind them | https://www.youtube.com/watch?v=VFe0j8Vys9w |
-| 003 | 2026-12-26 10:00 | We hang three stockings. Every year I find four. | Christmas Eve; stocking for the boy in the chimney is empty | no |
+| 003 | 2026-12-26 10:00 | We hang three stockings. Every year I find four. | Christmas Eve; stocking for the boy in the chimney is empty | https://www.youtube.com/watch?v=rNvIhEL4Z6o |
 | 002 | 2026-12-27 10:00 | The mirror in my new flat is slow | Bathroom mirror; reflection catches up, then leads | no |
