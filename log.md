@@ -8,4 +8,4 @@ Files for waiting videos are on the `videos` branch as NNN.mp4.
 | 004 | 2026-12-25 10:00 | My dad still dresses up as Santa | Christmas; dad stopped years ago, the suit is in the loft, someone else is behind them | https://www.youtube.com/watch?v=VFe0j8Vys9w |
 | 003 | 2026-12-26 10:00 | We hang three stockings. Every year I find four. | Christmas Eve; stocking for the boy in the chimney is empty | https://www.youtube.com/watch?v=rNvIhEL4Z6o |
 | 002 | 2026-12-27 10:00 | The mirror in my new flat is slow | Bathroom mirror; reflection catches up, then leads | https://www.youtube.com/watch?v=4BLFyyAjBdY |
-| 005 | 2026-12-28 10:00 | My car thinks someone is sitting next to me | Night drive past a bus stop; passenger seatbelt light goes off, then the seat behind the driver lights up | no |
+| 005 | 2026-12-28 10:00 | My car thinks someone is sitting next to me | Night drive past a bus stop; passenger seatbelt light goes off, then the seat behind the driver lights up | https://www.youtube.com/watch?v=RCIE3x_jn24 |
