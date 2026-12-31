@@ -9,3 +9,4 @@ Files for waiting videos are on the `videos` branch as NNN.mp4.
 | 003 | 2026-12-26 10:00 | We hang three stockings. Every year I find four. | Christmas Eve; stocking for the boy in the chimney is empty | https://www.youtube.com/watch?v=rNvIhEL4Z6o |
 | 002 | 2026-12-27 10:00 | The mirror in my new flat is slow | Bathroom mirror; reflection catches up, then leads | https://www.youtube.com/watch?v=4BLFyyAjBdY |
 | 005 | 2026-12-28 10:00 | My car thinks someone is sitting next to me | Night drive past a bus stop; passenger seatbelt light goes off, then the seat behind the driver lights up | https://www.youtube.com/watch?v=RCIE3x_jn24 |
+| 006 | 2027-01-01 10:00 | My new diary was already filled in | New Year diary written in her own hand; page two is by whoever is in the cupboard under the stairs | no |
