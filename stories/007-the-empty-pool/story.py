@@ -331,10 +331,11 @@ def frame(sc,i,t,d,T,f):
     if sc=='new':
         return move(memo('m0',lambda:man((.5,0))),1.05+.10*u,.5,.34)
     if sc=='tell':
-        if u<.5:return move(memo('m0',lambda:man((.5,0))),1.16+.05*u,.5,.34)
+        if u<.5:return torch(move(memo(('h',8),lambda:hall(PATH)),1.62+.15*u,.60,.62),600-60*u,900+60*math.sin(t*2),430,.42)
         return move(memo('m1',lambda:man((-.7,.1))),1.19+.08*u,.5,.34)
     if sc=='stare':
-        k=round(ez((u-.35)*2)*8)/8;return move(memo(('ms',k),lambda:man((-.1,1),0,k,False,k)),1.06+.26*u,.5,.33)
+        if u<.36:return torch(move(memo(('t',4),lambda:tiles(4)),1.2+.2*u,.5,.45),540+30*math.sin(t*3),800,430,.42)
+        k=round(ez((u-.42)*2.4)*8)/8;return move(memo(('ms',k),lambda:man((-.1,1),0,k,False,k)),1.06+.26*u,.5,.33)
     if sc=='call':
         sp=f.T[i]['speech'];m=round(abs(math.sin(t*9))*3)/3 if t>sp*.58 and t<sp+.1 else 0
         return move(memo(('mc',m),lambda:man((-.1,.8 if t<sp*.5 else 1),m,1,True,1)),1.07+.10*u,.52,.36)
